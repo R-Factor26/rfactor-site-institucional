@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Displays personalizados para PDV | Kazulo Displays</title>
+<meta name="description" content="Displays personalizados para PDV desde 1989: criação, impressão, fabricação própria com CNC e logística. Kazulo Displays, Valinhos/SP.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Kazulo Displays">
+<meta property="og:title" content="Displays personalizados para PDV | Kazulo Displays">
+<meta property="og:description" content="Criação, impressão, fabricação própria e logística de displays para ponto de venda desde 1989.">
+<meta property="og:image" content="https://www.kazulo.com.br/img/imgfixa/12c91ee0c2e5537cb06ca25cfb75c495.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#1e4679; --azul-esc:#15345c; --azul-claro:#2c5d9b;
+  --amarelo:#f5b800; --cinza:#f3f5f8; --cinza-2:#e4e8ee; --texto:#333b45; --suave:#6a7480;
+  --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Open Sans",Arial,sans-serif;color:var(--texto);line-height:1.65;background:#fff}
+h1,h2,h3,h4{font-family:Montserrat,Arial,sans-serif;color:var(--azul);line-height:1.2}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.titulo{text-align:center;margin-bottom:46px}
+.titulo small{display:block;font-family:Montserrat;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-claro);margin-bottom:8px}
+.titulo h2{font-size:2.1rem;font-weight:800}
+.titulo h2::after{content:"";display:block;width:60px;height:4px;background:var(--amarelo);margin:16px auto 0}
+.titulo p{max-width:640px;margin:16px auto 0;color:var(--suave)}
+.btn{display:inline-block;font-family:Montserrat;font-weight:700;font-size:.9rem;padding:13px 28px;border-radius:4px;transition:background .2s;cursor:pointer;border:0}
+.btn-amarelo{background:var(--amarelo);color:var(--azul-esc)}
+.btn-amarelo:hover{background:#e0a800}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-azul:hover{background:var(--azul-esc)}
+.btn-borda{border:2px solid var(--azul);color:var(--azul);padding:11px 24px}
+.btn-borda:hover{background:var(--azul);color:#fff}
+
+/* BARRA SUPERIOR */
+.topo{background:var(--azul-esc);color:#c9d6e8;font-size:.82rem}
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
+.topo .contatos{display:flex;gap:22px}
+.topo .contatos span{display:flex;align-items:center;gap:6px}
+.topo svg{width:14px;height:14px;fill:currentColor}
+.sociais{display:flex;gap:6px}
+.sociais a{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;transition:background .2s}
+.sociais a:hover{background:rgba(255,255,255,.15);color:#fff}
+
+.topo .dir{display:flex;align-items:center;gap:14px}
+.idiomas{display:flex;gap:2px;border-left:1px solid rgba(255,255,255,.2);padding-left:12px}
+.idiomas button{display:flex;align-items:center;gap:5px;background:none;border:0;color:#c9d6e8;font-family:Montserrat;font-weight:700;font-size:.74rem;padding:4px 7px;border-radius:3px;cursor:pointer;letter-spacing:.04em}
+.idiomas svg{width:20px;height:14px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.25);flex-shrink:0}
+.idiomas button:hover{color:#fff;background:rgba(255,255,255,.12)}
+.idiomas button.on{background:var(--amarelo);color:var(--azul-esc)}
+
+/* CABEÇALHO */
+header{background:var(--azul);position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+header .logo img{height:58px;width:auto}
+nav ul{display:flex;list-style:none;gap:4px}
+nav a{display:block;color:#fff;font-family:Montserrat;font-weight:600;font-size:.9rem;padding:10px 14px;border-radius:4px;transition:.2s}
+nav a:hover,nav a.ativo{color:var(--amarelo)}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer}
+.menu-btn svg{width:30px;height:30px}
+
+/* BANNER */
+.banner{position:relative;background:#e9ecef;overflow:hidden}
+.slides{display:flex;transition:transform .7s ease}
+.slides>*{width:100%;flex-shrink:0;aspect-ratio:1400/788;max-height:620px}
+.slides img{object-fit:cover}
+.slide-fab{position:relative;background-size:cover;background-position:center;display:flex;align-items:center}
+.slide-fab::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,52,92,.92) 0%,rgba(21,52,92,.75) 45%,rgba(21,52,92,.15) 80%)}
+.slide-fab .txt{position:relative;max-width:var(--max);width:100%;margin:0 auto;padding:0 80px;color:#fff}
+.slide-fab small{display:inline-block;background:var(--amarelo);color:var(--azul-esc);font-family:Montserrat;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:3px;margin-bottom:16px}
+.slide-fab h2{color:#fff;font-size:2.7rem;font-weight:800;max-width:600px;margin-bottom:14px}
+.slide-fab p{max-width:520px;color:#dbe4f0;margin-bottom:24px;font-size:1.05rem}
+.slide-fab .bts{display:flex;gap:12px;flex-wrap:wrap}
+.btn-branco{border:2px solid #fff;color:#fff;padding:11px 24px}
+.btn-branco:hover{background:#fff;color:var(--azul)}
+.banner .seta{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(30,70,121,.75);color:#fff;font-size:1.5rem;cursor:pointer}
+.banner .seta:hover{background:var(--azul)}
+.banner .ant{left:18px}.banner .prox{right:18px}
+.pontos{position:absolute;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.pontos button{width:12px;height:12px;border-radius:50%;border:2px solid #fff;background:transparent;cursor:pointer}
+.pontos button.on{background:#fff}
+
+/* DIFERENCIAIS */
+.difs{background:var(--azul);color:#fff;padding:0}
+.difs .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.dif{display:flex;gap:14px;align-items:center;padding:28px 20px;border-right:1px solid rgba(255,255,255,.12)}
+.dif:last-child{border-right:0}
+.dif svg{width:38px;height:38px;flex-shrink:0;stroke:var(--amarelo)}
+.dif b{font-family:Montserrat;display:block;font-size:.98rem}
+.dif span{font-size:.82rem;color:#c9d6e8}
+
+/* EMPRESA */
+.empresa .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.empresa img{border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.empresa h2{font-size:2rem;font-weight:800;margin-bottom:18px}
+.empresa p{margin-bottom:14px}
+.valores{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:20px 0 26px;list-style:none}
+.valores li{display:flex;gap:8px;align-items:center;font-weight:600;font-size:.92rem;color:var(--azul)}
+.valores li::before{content:"";width:18px;height:18px;flex-shrink:0;border-radius:50%;background:var(--amarelo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315345c' stroke-width='4'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.missao{background:var(--cinza);border-left:4px solid var(--amarelo);padding:16px 20px;border-radius:0 6px 6px 0;margin-bottom:24px}
+.missao b{font-family:Montserrat;color:var(--azul);display:block;margin-bottom:4px}
+
+/* NÚMEROS */
+.numeros{background:linear-gradient(rgba(21,52,92,.9),rgba(21,52,92,.9)),url(img/imgfixa/1e6af73142cdc11db0614a7e3d7a034e.jpg) center/cover;color:#fff;padding:60px 0}
+.numeros .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.numeros b{font-family:Montserrat;font-size:2.6rem;font-weight:800;display:block;color:var(--amarelo);line-height:1.1}
+.numeros span{font-size:.92rem;color:#dbe4f0}
+
+/* PRODUTOS */
+.produtos{background:var(--cinza)}
+.grade-prod{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06);transition:box-shadow .25s,transform .25s;display:flex;flex-direction:column}
+.card:hover{box-shadow:0 10px 26px rgba(0,0,0,.13);transform:translateY(-3px)}
+.card .foto{aspect-ratio:320/360;background:#fff;border-bottom:1px solid var(--cinza-2);padding:10px}
+.card .foto img{width:100%;height:100%;object-fit:contain}
+.card .info{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.08rem;margin-bottom:6px}
+.card p{font-size:.86rem;color:var(--suave);flex:1;margin-bottom:14px}
+.card .btn{font-size:.8rem;padding:9px 16px;text-align:center}
+
+/* SERVIÇOS */
+.grade-serv{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.serv{border:1px solid var(--cinza-2);border-radius:6px;overflow:hidden;background:#fff}
+.serv img{aspect-ratio:479/388;object-fit:cover;width:100%}
+.serv div{padding:20px}
+.serv h3{font-size:1.15rem;margin-bottom:8px}
+.serv p{font-size:.88rem;color:var(--suave)}
+
+/* FÁBRICA */
+.fab-topo{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;margin-bottom:40px}
+.fab-video{position:relative;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.fab-video video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.fab-video span{position:absolute;left:14px;bottom:14px;background:rgba(21,52,92,.85);color:#fff;font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:3px}
+.capac{list-style:none;display:grid;gap:16px}
+.capac li{display:flex;gap:14px}
+.capac .n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--azul);color:var(--amarelo);font-family:Montserrat;font-weight:800;display:grid;place-items:center;font-size:.9rem}
+.capac b{display:block;font-family:Montserrat;color:var(--azul)}
+.capac span{font-size:.9rem;color:var(--suave)}
+.fab-grade{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fab-grade figure{position:relative;border-radius:6px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;background:#ddd}
+.fab-grade figure.dest{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.fab-grade figure:last-child{grid-column:span 2;aspect-ratio:auto}
+.fab-grade img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.fab-grade figure:hover img{transform:scale(1.05)}
+.fab-grade figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;background:linear-gradient(transparent,rgba(10,25,45,.85));color:#fff;font-family:Montserrat;font-weight:600;font-size:.85rem}
+
+/* PORTFÓLIO */
+.portfolio{background:var(--cinza)}
+.filtros{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:30px}
+.filtros button{font-family:Montserrat;font-weight:600;font-size:.82rem;padding:9px 16px;border:1px solid var(--cinza-2);background:#fff;color:var(--azul);border-radius:4px;cursor:pointer}
+.filtros button:hover{border-color:var(--azul)}
+.filtros button.on{background:var(--azul);color:#fff;border-color:var(--azul)}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.galeria figure{background:#fff;border-radius:6px;aspect-ratio:1;padding:8px;cursor:zoom-in;box-shadow:0 1px 6px rgba(0,0,0,.06);transition:box-shadow .2s;position:relative}
+.galeria figure:hover{box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.galeria img{width:100%;height:100%;object-fit:contain}
+.galeria figure.oculta{display:none}
+.mais{text-align:center;margin-top:30px}
+
+/* CLIENTES */
+.grade-cli{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.cli{background:#fff;border:1px solid var(--cinza-2);border-radius:6px;aspect-ratio:3/2;display:grid;place-items:center;padding:12px;transition:box-shadow .2s}
+.cli:hover{box-shadow:0 6px 16px rgba(0,0,0,.1)}
+.cli img{max-width:100%;max-height:100%;object-fit:contain}
+
+/* SUSTENTABILIDADE */
+.sustent{background:var(--cinza)}
+.sustent .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.sustent h2{font-size:2rem;font-weight:800;margin-bottom:18px}
+.sustent p{margin-bottom:14px}
+.fotos-s{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fotos-s img{border-radius:6px;width:100%;height:100%;object-fit:cover}
+.fotos-s .larga{grid-column:1/-1;aspect-ratio:1000/450}
+
+/* CONTATO */
+.contato .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.contato h3{font-size:1.4rem;margin-bottom:18px}
+.canal{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--cinza-2)}
+.canal .ic{width:44px;height:44px;border-radius:50%;background:var(--azul);display:grid;place-items:center;flex-shrink:0}
+.canal .ic svg{width:20px;height:20px;fill:#fff}
+.canal small{display:block;color:var(--suave);font-size:.8rem}
+.canal b{color:var(--azul);font-family:Montserrat;font-weight:700}
+.mapa{margin-top:20px;border-radius:6px;overflow:hidden;border:1px solid var(--cinza-2)}
+.mapa iframe{width:100%;height:220px;border:0;display:block}
+form{background:var(--cinza);padding:32px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+form h3{grid-column:1/-1;margin-bottom:0}
+form .tot{grid-column:1/-1}
+form label{display:block;font-size:.82rem;font-weight:600;margin-bottom:5px}
+form input,form select,form textarea{width:100%;padding:12px 14px;border:1px solid #cfd6df;border-radius:4px;font:inherit;font-size:.92rem;background:#fff}
+form input:focus,form select:focus,form textarea:focus{outline:2px solid var(--azul-claro);border-color:transparent}
+form textarea{min-height:120px;resize:vertical}
+form .obs{font-size:.78rem;color:var(--suave)}
+
+/* RODAPÉ */
+footer{background:var(--azul-esc);color:#c9d6e8;font-size:.9rem}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:36px;padding:56px 20px 40px}
+footer h4{color:#fff;font-size:1rem;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--amarelo)}
+footer .logo-r{height:56px;margin-bottom:16px}
+footer .sociais{margin-top:18px}
+footer .sociais a{width:36px;height:36px;background:rgba(255,255,255,.1)}
+footer .sociais svg{width:16px;height:16px;fill:#fff}
+footer .base{border-top:1px solid rgba(255,255,255,.1);padding:18px 20px;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;max-width:var(--max);margin:0 auto}
+
+/* WHATSAPP */
+.wpp{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.wpp svg{width:30px;height:30px;fill:#fff}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;background:rgba(10,20,35,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:50px}
+.lb.aberto{display:flex}
+.lb img{max-width:90vw;max-height:82vh;background:#fff;border-radius:6px;padding:10px}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:1.5rem;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.3)}
+.lb .fechar{top:20px;right:20px}.lb .ant{left:20px}.lb .prox{right:20px}
+.lb .leg{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:.9rem}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* FAQ */
+.faq{background:#fff}
+.faq .lista{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.faq details{border:1px solid var(--cinza-2);border-radius:6px;background:#fff}
+.faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 22px;font-family:Montserrat;font-weight:700;color:var(--azul);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--azul-claro)}
+.faq details[open] summary::after{content:"–"}
+.faq details[open]{border-color:var(--azul-claro);box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.faq details p{padding:0 22px 20px;color:var(--suave)}
+/* CONSENTIMENTO */
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.82rem}
+.consent input{width:auto;margin-top:3px}
+.consent a,.link-pol{color:var(--azul-claro);text-decoration:underline;cursor:pointer}
+/* MODAL POLÍTICA */
+.modal{position:fixed;inset:0;background:rgba(10,20,35,.7);z-index:110;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.aberto{display:flex}
+.modal .caixa{background:#fff;border-radius:8px;max-width:640px;width:100%;max-height:85vh;overflow:auto;padding:32px;position:relative}
+.modal h3{margin-bottom:14px}
+.modal p{margin-bottom:12px;font-size:.92rem}
+.modal .fechar-m{position:absolute;top:12px;right:14px;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--suave)}
+
+/* FAIXA DE CHAMADA */
+.chamada{background:var(--azul);color:#fff;padding:56px 0}
+.chamada .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.chamada h2{color:#fff;font-size:1.9rem;font-weight:800;margin-bottom:6px}
+.chamada p{color:#dbe4f0}
+.chamada .bts{display:flex;gap:12px;flex-wrap:wrap}
+/* AVISO DE COOKIES */
+.cookies{position:fixed;left:20px;right:96px;bottom:20px;z-index:70;background:var(--azul-esc);color:#dbe4f0;border-radius:6px;padding:16px 20px;display:none;align-items:center;gap:18px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-size:.86rem;max-width:900px}
+.cookies.ver{display:flex}
+.cookies a{color:var(--amarelo);text-decoration:underline;cursor:pointer}
+.cookies .btn{padding:9px 20px;flex-shrink:0}
+
+/* ===== MOVIMENTO ===== */
+.progresso{position:fixed;top:0;left:0;height:3px;width:0;background:var(--amarelo);z-index:90;transition:width .1s linear}
+header .wrap{transition:height .3s}
+header .logo img{transition:height .3s}
+header.compacto .wrap{height:66px}
+header.compacto .logo img{height:46px}
+/* banner: troca com fade + zoom lento */
+.banner .slides{display:grid;transform:none!important}
+.slides>*{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 1s}
+.slides>.ativo{opacity:1;visibility:visible;z-index:1}
+.slides img,.slide-fab video{transform:scale(1.08);transition:transform 7s ease-out}
+.slides>.ativo img,.slides>.ativo video{transform:scale(1)}
+.slide-fab{overflow:hidden}
+.slide-fab video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.slide-fab::before{z-index:1}
+.slide-fab .txt{z-index:2}
+.slide-fab .txt>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.slide-fab.ativo .txt>*{opacity:1;transform:none}
+.slide-fab.ativo .txt>*:nth-child(2){transition-delay:.15s}
+.slide-fab.ativo .txt>*:nth-child(3){transition-delay:.3s}
+.slide-fab.ativo .txt>*:nth-child(4){transition-delay:.45s}
+.pontos button{transition:width .3s,background .3s}
+.pontos button.on{width:30px;border-radius:6px}
+.banner .rolar{position:absolute;left:50%;bottom:54px;transform:translateX(-50%);z-index:3;width:26px;height:42px;border:2px solid rgba(255,255,255,.8);border-radius:14px;display:none}
+.banner .rolar::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:rolar 1.8s infinite}
+@keyframes rolar{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+/* revelar ao rolar */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.esq{transform:translateX(-40px)}.rv.dir{transform:translateX(40px)}.rv.zoom{transform:scale(.94)}
+.rv.in{opacity:1;transform:none}
+.titulo h2::after{width:0;transition:width .8s .3s ease}
+.titulo.in h2::after{width:60px}
+/* números com parallax */
+.numeros{background-attachment:fixed}
+.numeros b{font-variant-numeric:tabular-nums}
+/* diferenciais */
+.dif svg{transition:transform .4s}
+.dif:hover svg{transform:translateY(-4px) rotate(-6deg)}
+/* cards de produto */
+.card .foto img{transition:transform .6s}
+.card:hover .foto img{transform:scale(1.07)}
+.btn{position:relative;overflow:hidden}
+.btn-amarelo::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn-amarelo:hover::after{left:140%}
+/* serviços: linha do processo */
+.grade-serv{position:relative;counter-reset:etapa}
+.serv{position:relative;transition:transform .35s,box-shadow .35s}
+.serv:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.serv img{transition:transform .6s}
+.serv:hover img{transform:scale(1.06)}
+.serv>img{display:block}
+.serv{overflow:hidden}
+.serv::before{counter-increment:etapa;content:"0" counter(etapa);position:absolute;top:12px;left:12px;z-index:2;background:var(--amarelo);color:var(--azul-esc);font-family:Montserrat;font-weight:800;font-size:.8rem;padding:5px 10px;border-radius:3px}
+.linha-proc{height:4px;background:var(--cinza-2);border-radius:2px;margin:-20px 0 34px;overflow:hidden}
+.linha-proc i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--azul),var(--amarelo));transition:width 1.8s cubic-bezier(.4,0,.2,1)}
+.linha-proc.in i{width:100%}
+/* fábrica */
+.capac li{opacity:0;transform:translateX(30px);transition:opacity .6s,transform .6s}
+.capac.in li{opacity:1;transform:none}
+.capac.in li:nth-child(2){transition-delay:.12s}.capac.in li:nth-child(3){transition-delay:.24s}.capac.in li:nth-child(4){transition-delay:.36s}.capac.in li:nth-child(5){transition-delay:.48s}
+.capac .n{transition:transform .3s,background .3s}
+.capac li:hover .n{transform:scale(1.12);background:var(--amarelo);color:var(--azul-esc)}
+/* portfólio: entrada ao filtrar */
+.galeria figure{animation:entrar .5s both}
+@keyframes entrar{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.galeria img{transition:transform .5s}
+.galeria figure:hover img{transform:scale(1.06)}
+/* clientes em movimento */
+.marquee{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee+.marquee{margin-top:14px}
+.faixa{display:flex;gap:14px;width:max-content;animation:desliza 50s linear infinite}
+.marquee.inv .faixa{animation-direction:reverse}
+.marquee:hover .faixa{animation-play-state:paused}
+.faixa .cli{width:170px;flex-shrink:0}
+@keyframes desliza{to{transform:translateX(calc(-50% - 7px))}}
+/* lightbox */
+.lb img{animation:entrar .35s both}
+/* topo */
+.subir{position:fixed;right:28px;bottom:92px;z-index:60;width:42px;height:42px;border-radius:50%;border:0;background:var(--azul);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.subir.ver{opacity:1;transform:none;pointer-events:auto}
+@media(min-width:821px){.banner .rolar{display:block}}
+@media(max-width:820px){.numeros{background-attachment:scroll}.linha-proc{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.capac li,.slide-fab .txt>*{opacity:1!important;transform:none!important}}
+
+/* RESPONSIVO */
+@media(max-width:1000px){
+  .grade-prod,.grade-serv,.fab-grade{grid-template-columns:repeat(2,1fr)}
+  .fab-topo{grid-template-columns:1fr}
+  .slide-fab h2{font-size:2rem}
+  .grade-cli{grid-template-columns:repeat(5,1fr)}
+  .difs .wrap{grid-template-columns:1fr 1fr}
+  .dif:nth-child(2){border-right:0}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){
+  .topo .contatos span:nth-child(n+2){display:none}
+  nav{display:none;position:absolute;top:84px;left:0;right:0;background:var(--azul-esc)}
+  nav.aberto{display:block}
+  nav ul{flex-direction:column;padding:10px 20px 20px}
+  .menu-btn{display:block}
+  #btnOrc{display:none}
+  .empresa .wrap,.sustent .wrap,.contato .wrap{grid-template-columns:1fr}
+  .numeros .wrap{grid-template-columns:1fr 1fr;gap:24px}
+  .banner .seta{display:none}
+  .slides>*{aspect-ratio:auto;min-height:420px}
+  .slides img{min-height:0;aspect-ratio:1400/788;align-self:center}
+  .slide-fab .txt{padding:30px 24px 56px}
+  .slide-fab::before{background:rgba(21,52,92,.8)}
+  nav a{padding:10px 12px}
+  form{grid-template-columns:1fr}
+  section{padding:60px 0}
+}
+@media(max-width:520px){
+  .grade-prod,.grade-serv{grid-template-columns:1fr}
+  .topo .contatos{display:none}
+  .cookies{left:10px;right:10px;bottom:90px;flex-direction:column;align-items:stretch;text-align:center}
+  .topo .sociais a{width:24px}
+  .topo .wrap{justify-content:center}
+  .dif{padding:16px 10px;gap:10px;border-right:0}
+  .dif svg{width:28px;height:28px}
+  .dif span{display:none}
+  .grade-cli{grid-template-columns:repeat(3,1fr)}
+  .valores{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .titulo h2,.empresa h2,.sustent h2{font-size:1.6rem}
+}
+</style>
+</head>
+<body>
+<div class="progresso" id="progresso"></div>
+
+<!-- BARRA SUPERIOR -->
+<div class="topo">
+  <div class="wrap">
+    <div class="contatos">
+      <span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(19) 3881-1555</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg>Comercial (19) 99325-1683</span>
+      <span><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Valinhos/SP</span>
+    </div>
+    <div class="dir"><div class="sociais" id="sociaisTopo"></div><div class="idiomas" id="idiomas" aria-label="Idioma"></div></div>
+  </div>
+</div>
+
+<!-- CABEÇALHO -->
+<header>
+  <div class="wrap">
+    <a href="#inicio" class="logo"><img src="img/logo2.png" alt="Kazulo Displays 35 anos"></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="#inicio" class="ativo">Inicial</a></li>
+        <li><a href="#empresa">Quem somos</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#fabrica">Fábrica</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#clientes">Clientes</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a href="#contato" class="btn btn-amarelo" id="btnOrc">Solicite um orçamento</a>
+    <button class="menu-btn" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('aberto')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- BANNER -->
+<h1 class="sr">Kazulo Displays: displays personalizados para PDV</h1>
+<div class="banner" id="inicio">
+  <div class="slides" id="slides">
+    <div class="slide-fab ativo">
+      <video src="img/fabrica/fabrica.mp4" poster="img/fabrica/fabrica-visao-geral.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+      <div class="txt">
+        <small>Fabricação própria</small>
+        <h2>Do corte a laser à pintura, tudo dentro de casa</h2>
+        <p>Estrutura industrial completa em Valinhos/SP, com corte a laser de chapas e tubos, dobra CNC e linha de pintura automatizada.</p>
+        <div class="bts"><a href="#fabrica" class="btn btn-amarelo">Conheça a fábrica</a><a href="#contato" class="btn btn-branco">Solicite um orçamento</a></div>
+      </div>
+    </div>
+    <img src="img/imgfixa/f95c7e7253a95d2790d374385bf5d6b5.jpg" alt="Nossa missão: excelência e o melhor serviço, com responsabilidade social e sustentabilidade">
+    <img src="img/imgfixa/12c91ee0c2e5537cb06ca25cfb75c495.jpg" alt="Design, inovação e criatividade em soluções para PDV">
+    <img src="img/imgfixa/1e6af73142cdc11db0614a7e3d7a034e.jpg" alt="Infraestrutura completa em área de 20.000 m²">
+    <img src="img/imgfixa/20b2f02a615278ebd27b3b633f81feb1.jpg" alt="Cultura Kazulo">
+  </div>
+  <button class="seta ant" aria-label="Anterior">‹</button>
+  <button class="seta prox" aria-label="Próximo">›</button>
+  <div class="pontos" id="pontos"></div>
+  <a href="#empresa" class="rolar" aria-label="Rolar para baixo"></a>
+</div>
+
+<!-- DIFERENCIAIS -->
+<div class="difs">
+  <div class="wrap">
+    <div class="dif"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg><div><b>Criação</b><span>Design e engenharia próprios</span></div></div>
+    <div class="dif"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><div><b>Impressão</b><span>Artes adequadas a cada processo</span></div></div>
+    <div class="dif"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg><div><b>Fabricação própria</b><span>Corte a laser, dobra CNC e pintura</span></div></div>
+    <div class="dif"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><div><b>Logística</b><span>Entrega conforme sua necessidade</span></div></div>
+  </div>
+</div>
+
+<!-- QUEM SOMOS -->
+<section class="empresa" id="empresa">
+  <div class="wrap">
+    <img src="img/imgemp.jpg" alt="Displays Kazulo em ponto de venda">
+    <div>
+      <div class="titulo" style="text-align:left;margin-bottom:0"><small>Quem somos</small></div>
+      <h2>Soluções para PDV desde 1989</h2>
+      <p>A Kazulo Displays é uma indústria e comércio de displays para ponto de venda, incluindo displays promocionais personalizados. Atuamos no segmento desde 1989, com foco em inovação tecnológica e mercadológica e no compromisso com a qualidade.</p>
+      <p>Nossa estrutura fica em Valinhos/SP, em uma área de 20.000 m², onde reunimos criação, impressão, fabricação com maquinário próprio e logística.</p>
+      <div class="missao"><b>Nossa missão</b>Prover excelência e o melhor serviço onde quer que atuemos, com responsabilidade social e sustentabilidade.</div>
+      <ul class="valores">
+        <li>Qualidade</li><li>Proteção ambiental</li>
+        <li>Eficiência operacional</li><li>Respeito humano</li>
+        <li>Ética</li><li>Compromisso</li>
+      </ul>
+      <a href="#contato" class="btn btn-azul">Fale com nossa equipe</a>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<div class="numeros">
+  <div class="wrap">
+    <div><b><span class="cnt" data-n="1989" data-ano="1">1989</span></b><span>Ano de fundação</span></div>
+    <div><b><span class="cnt" data-n="20000">20.000</span> m²</b><span>De área em Valinhos/SP</span></div>
+    <div><b><span class="cnt" data-n="35">35</span>+</b><span>Marcas atendidas</span></div>
+    <div><b><span class="cnt" data-n="8">8</span></b><span>Linhas de produtos</span></div>
+  </div>
+</div>
+
+<!-- PRODUTOS -->
+<section class="produtos" id="produtos">
+  <div class="wrap">
+    <div class="titulo"><small>Linha de displays</small><h2>Nossos produtos</h2><p>Displays desenvolvidos sob medida para cada marca, produto e ponto de venda.</p></div>
+    <div class="grade-prod" id="gradeProd"></div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="titulo"><small>Serviços</small><h2>Do projeto à entrega</h2><p>Todas as etapas em um só fornecedor, com controle de qualidade, prazo e custo.</p></div>
+    <div class="linha-proc"><i></i></div>
+    <div class="grade-serv">
+      <div class="serv"><img src="img/servicos/img01.jpg" alt="Criação"><div><h3>Criação</h3><p>Design e engenharia de desenvolvimento para criar o display ideal para a sua marca e o seu produto.</p></div></div>
+      <div class="serv"><img src="img/servicos/9a5f3df69c197197b9f4ca36c2c65163.jpg" alt="Impressão"><div><h3>Impressão</h3><p>Adequação das artes aos formatos e processos de impressão, com fidelidade de cores e acabamento.</p></div></div>
+      <div class="serv"><img src="img/fabrica/corte-laser-cabecote.jpg" alt="Corte a laser"><div><h3>Maquinário</h3><p>Parque fabril próprio com corte a laser de chapas e tubos, dobradeiras CNC e linha de pintura.</p></div></div>
+      <div class="serv"><img src="img/servicos/c0d83e7ee225db146387141279d330e7.jpg" alt="Logística"><div><h3>Logística</h3><p>Gerenciamento das entregas de acordo com as necessidades de cada cliente.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSSA FÁBRICA -->
+<section id="fabrica" style="background:var(--cinza)">
+  <div class="wrap">
+    <div class="titulo"><small>Nossa fábrica</small><h2>Produção própria, do início ao fim</h2><p>Equipamentos modernos e equipe própria para garantir precisão, qualidade e prazo em cada projeto.</p></div>
+    <div class="fab-topo">
+      <div class="fab-video">
+        <video id="fabVideo" poster="img/fabrica/fabrica-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Corte a laser e pintura automatizada na fábrica da Kazulo"></video>
+        <span>Corte a laser e pintura automatizada</span>
+      </div>
+      <ul class="capac">
+        <li><div class="n">01</div><div><b>Corte a laser de chapas</b><span>Recortes precisos em chapas metálicas, com acabamento limpo.</span></div></li>
+        <li><div class="n">02</div><div><b>Corte a laser de tubos</b><span>Cortes e furações em tubos com exatidão.</span></div></li>
+        <li><div class="n">03</div><div><b>Dobra CNC</b><span>Dobradeiras com comando numérico para peças padronizadas.</span></div></li>
+        <li><div class="n">04</div><div><b>Pintura automatizada</b><span>Linha com pistolas automáticas e transportador aéreo para acabamento uniforme.</span></div></li>
+        <li><div class="n">05</div><div><b>Montagem e expedição</b><span>Displays montados e conferidos antes de seguir para o cliente.</span></div></li>
+      </ul>
+    </div>
+    <div class="fab-grade" id="fabGrade"></div>
+  </div>
+</section>
+
+<!-- PORTFÓLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="wrap">
+    <div class="titulo"><small>Portfólio</small><h2>Projetos realizados</h2><p>Confira alguns dos displays que desenvolvemos e fabricamos para nossos clientes.</p></div>
+    <div class="filtros" id="filtros"></div>
+    <div class="galeria" id="galeria"></div>
+    <div class="mais"><button class="btn btn-borda" id="btnMais">Carregar mais projetos</button></div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes">
+  <div class="wrap">
+    <div class="titulo"><small>Clientes</small><h2>Marcas que confiam na Kazulo</h2></div>
+    </div>
+  <div class="marquee"><div class="faixa" id="cli1"></div></div>
+  <div class="marquee inv"><div class="faixa" id="cli2"></div></div>
+  <div class="wrap">
+  </div>
+</section>
+
+<!-- CHAMADA -->
+<div class="chamada">
+  <div class="wrap">
+    <div><h2>Seu próximo display começa aqui</h2><p>Fale com nossa equipe comercial e receba uma proposta para o seu projeto.</p></div>
+    <div class="bts"><a href="#contato" class="btn btn-amarelo">Solicitar orçamento</a><a href="https://api.whatsapp.com/send?phone=5519993251683" target="_blank" rel="noopener" class="btn btn-branco" id="ctaWpp">Chamar no WhatsApp</a></div>
+  </div>
+</div>
+
+<!-- SUSTENTABILIDADE -->
+<section class="sustent" id="sustentabilidade">
+  <div class="wrap">
+    <div class="fotos-s">
+      <img class="larga" src="img/sobre_2.jpg" alt="Mãos plantando uma muda">
+      <img src="img/imgemp2.jpg" alt="Cuidado com a natureza">
+      <img src="img/imgemp3.jpg" alt="Criança brincando ao ar livre">
+    </div>
+    <div>
+      <div class="titulo" style="text-align:left;margin-bottom:0"><small>Sustentabilidade</small></div>
+      <h2>Ecológica desde a origem</h2>
+      <p>A Kazulo nasceu na Fazenda São Pedro Apóstolo, em Valinhos/SP, em uma área de preservação ambiental. O respeito à natureza faz parte da nossa história.</p>
+      <p>Trabalhamos com uso racional de energia e reengenharia permanente dos processos, buscando racionalizar custos de fabricação e otimizar a logística, com responsabilidade social e ambiental.</p>
+      <a href="#contato" class="btn btn-azul" style="margin-top:8px">Conheça a Kazulo</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="titulo"><small>Dúvidas frequentes</small><h2>Perguntas frequentes</h2></div>
+    <div class="lista">
+      <details open><summary>O que a Kazulo Displays faz?</summary><p>Desenvolvemos e fabricamos displays para ponto de venda desde 1989. Cuidamos de todas as etapas: criação, impressão, fabricação com maquinário próprio e logística de entrega.</p></details>
+      <details><summary>Vocês desenvolvem projetos sob medida?</summary><p>Sim. Cada display é desenvolvido para a marca, o produto e o ponto de venda do cliente. Também temos uma linha de projetos especiais para desafios específicos.</p></details>
+      <details><summary>Como solicito um orçamento?</summary><p>Preencha o formulário desta página ou fale com o comercial pelo WhatsApp (19) 99325-1683. Informe o produto, a quantidade estimada, o prazo e os pontos de venda.</p></details>
+      <details><summary>Sou fornecedor. Como falo com a Kazulo?</summary><p>Fale com o setor de Suprimentos pelo WhatsApp (19) 99381-0291 ou escolha o assunto "Sou fornecedor" no formulário.</p></details>
+      <details><summary>Como faço para trabalhar na Kazulo?</summary><p>Escolha o assunto "Trabalhe conosco" no formulário e conte sobre a sua experiência. Nossa equipe entrará em contato quando houver uma vaga compatível.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <div class="titulo" style="text-align:left;margin-bottom:10px"><small>Contato</small><h2 style="font-size:1.9rem">Fale conosco</h2></div>
+      <div class="canal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></div><div><small>Telefone</small><a href="tel:+551938811555"><b>(19) 3881-1555</b></a></div></div>
+      <div class="canal"><div class="ic" style="background:#25d366"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg></div><div><small>WhatsApp Comercial</small><a href="https://api.whatsapp.com/send?phone=5519993251683" target="_blank" rel="noopener"><b>(19) 99325-1683</b></a></div></div>
+      <div class="canal"><div class="ic" style="background:#25d366"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg></div><div><small>WhatsApp Suprimentos (fornecedores)</small><a href="https://api.whatsapp.com/send?phone=5519993810291" target="_blank" rel="noopener"><b>(19) 99381-0291</b></a></div></div>
+      <div class="canal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><div><small>Endereço</small><b>Estrada Municipal Mário Covas, s/n, Km 4,1<br>Bairro Macuco, Valinhos/SP</b></div></div>
+      <div class="mapa"><iframe title="Mapa Kazulo Displays" loading="lazy" src="https://www.google.com/maps?q=Estrada+Municipal+Mario+Covas+Km+4+Macuco+Valinhos+SP&output=embed"></iframe></div>
+    </div>
+    <form id="form">
+      <h3>Solicite um orçamento</h3>
+      <div><label for="f-nome">Nome *</label><input id="f-nome" name="nome" required></div>
+      <div><label for="f-emp">Empresa *</label><input id="f-emp" name="empresa" required></div>
+      <div><label for="f-email">E-mail</label><input id="f-email" name="email" type="email"></div>
+      <div><label for="f-tel">Telefone / WhatsApp *</label><input id="f-tel" name="tel" required></div>
+      <div><label for="f-assunto">Assunto *</label><select id="f-assunto" name="assunto" required>
+        <option value="orc">Solicitar orçamento</option><option value="forn">Sou fornecedor</option><option value="rh">Trabalhe conosco</option><option value="outro">Outros assuntos</option></select></div>
+      <div><label for="f-seg">Segmento *</label><select id="f-seg" name="segmento" required>
+        <option>Alimentos</option><option>Bebidas</option><option>Ferramentas</option><option>Construção</option><option>Automotivo</option><option>Pet</option><option>Higiene e limpeza</option><option>Elétrico e iluminação</option><option>Outros</option></select></div>
+      <div class="tot"><label for="tipo">Produto de interesse</label><select id="tipo" name="tipo"></select></div>
+      <div class="tot"><label for="f-origem">Como conheceu a Kazulo?</label><select id="f-origem" name="origem">
+        <option>Pesquisa no Google</option><option>Instagram</option><option>LinkedIn</option><option>Indicação</option><option>Feira ou evento</option><option>Já sou cliente</option><option>Outro</option></select></div>
+      <div class="tot"><label for="f-msg">Mensagem</label><textarea id="f-msg" name="msg" placeholder="Conte sobre o produto, quantidades, prazo e pontos de venda."></textarea></div>
+      <label class="consent tot"><input type="checkbox" required> <span>Concordo com o uso dos meus dados para retorno do contato, conforme a <a class="link-pol">Política de Privacidade</a>.</span></label>
+      <div class="tot"><button class="btn btn-amarelo" type="submit" style="width:100%">Enviar solicitação</button></div>
+      <p class="obs tot">Ao enviar, abriremos uma conversa no WhatsApp Comercial com os dados preenchidos.</p>
+    </form>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="wrap cols">
+    <div>
+      <img class="logo-r" src="img/logo_rodape2.png" alt="Kazulo Displays">
+      <p>Indústria e comércio de displays para PDV. Criação, impressão, fabricação própria e logística desde 1989.</p>
+      <div class="sociais" id="sociaisRodape"></div>
+    </div>
+    <div><h4>Institucional</h4><ul>
+      <li><a href="#empresa">Quem somos</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#fabrica">Nossa fábrica</a></li><li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#clientes">Clientes</a></li><li><a href="#sustentabilidade">Sustentabilidade</a></li><li><a href="#faq">Perguntas frequentes</a></li><li><a href="#contato" id="lnkRH">Trabalhe conosco</a></li><li><a class="link-pol">Política de Privacidade</a></li><li><a href="#contato">Contato</a></li></ul></div>
+    <div><h4>Produtos</h4><ul id="rodProd"></ul></div>
+    <div><h4>Contato</h4><ul>
+      <li>(19) 3881-1555</li><li>Comercial: (19) 99325-1683</li><li>Suprimentos: (19) 99381-0291</li>
+      <li>Estrada Municipal Mário Covas, s/n, Km 4,1 · Macuco · Valinhos/SP</li></ul></div>
+  </div>
+  <div class="base"><span>© <span id="ano"></span> Kazulo Displays. Todos os direitos reservados.</span><a href="#inicio">Voltar ao topo ↑</a></div>
+</footer>
+
+<a class="wpp" href="https://api.whatsapp.com/send?phone=5519993251683&text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+</a>
+
+<div class="modal" id="politica" role="dialog" aria-modal="true">
+  <div class="caixa">
+    <button class="fechar-m" aria-label="Fechar">✕</button>
+    <h3>Política de Privacidade</h3>
+    <p>Os dados enviados pelo formulário (nome, empresa, e-mail, telefone e mensagem) são usados somente para responder à sua solicitação e dar andamento ao atendimento comercial.</p>
+    <p>Não vendemos nem compartilhamos seus dados com terceiros para fins de marketing. O envio é feito pelo WhatsApp, e as informações ficam apenas com a nossa equipe.</p>
+    <p>Você pode pedir a qualquer momento a consulta, correção ou exclusão dos seus dados pelos nossos canais de contato, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+  </div>
+</div>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies">
+  <span>Usamos cookies para melhorar sua experiência e lembrar suas preferências, como o idioma. Saiba mais na nossa <a class="link-pol">Política de Privacidade</a>.</span>
+  <button class="btn btn-amarelo" id="okCookies">Entendi</button>
+</div>
+
+<button class="subir" id="subir" aria-label="Voltar ao topo">↑</button>
+
+<div class="lb" id="lb">
+  <button class="fechar" aria-label="Fechar">✕</button><button class="ant" aria-label="Anterior">‹</button><button class="prox" aria-label="Próxima">›</button>
+  <img id="lbImg" alt=""><div class="leg" id="lbLeg"></div>
+</div>
+
+<script>
+/* ===== Idiomas ===== */
+const IDIOMAS={pt:'PT',es:'ES',en:'EN',de:'DE'};
+const NOMES_IDIOMA={pt:'Português',es:'Español',en:'English',de:'Deutsch'};
+const BANDEIRAS={
+ pt:'<svg viewBox="0 0 20 14"><rect width="20" height="14" fill="#009c3b"/><path d="M10 1.6 18.2 7 10 12.4 1.8 7z" fill="#ffdf00"/><circle cx="10" cy="7" r="3.1" fill="#002776"/><path d="M7.1 6.3c1.9-.5 4-.2 5.8.9" stroke="#fff" stroke-width=".6" fill="none"/></svg>',
+ es:'<svg viewBox="0 0 20 14"><rect width="20" height="14" fill="#c60b1e"/><rect y="3.5" width="20" height="7" fill="#ffc400"/></svg>',
+ en:'<svg viewBox="0 0 60 42"><clipPath id="cuk"><rect width="60" height="42"/></clipPath><g clip-path="url(#cuk)"><rect width="60" height="42" fill="#012169"/><path d="M0 0 60 42M60 0 0 42" stroke="#fff" stroke-width="8"/><path d="M0 0 60 42M60 0 0 42" stroke="#c8102e" stroke-width="3"/><path d="M30 0v42M0 21h60" stroke="#fff" stroke-width="12"/><path d="M30 0v42M0 21h60" stroke="#c8102e" stroke-width="7"/></g></svg>',
+ de:'<svg viewBox="0 0 20 14"><rect width="20" height="4.67" fill="#000"/><rect y="4.67" width="20" height="4.67" fill="#dd0000"/><rect y="9.33" width="20" height="4.67" fill="#ffce00"/></svg>'
+};
+// textos fixos da página: chave = texto em português
+const TXT={
+'Comercial (19) 99325-1683':['Comercial (19) 99325-1683','Sales (19) 99325-1683','Vertrieb (19) 99325-1683'],
+'Inicial':['Inicio','Home','Start'],
+'Quem somos':['Quiénes somos','About us','Über uns'],
+'Produtos':['Productos','Products','Produkte'],
+'Serviços':['Servicios','Services','Leistungen'],
+'Portfólio':['Portafolio','Portfolio','Portfolio'],
+'Clientes':['Clientes','Clients','Kunden'],
+'Contato':['Contacto','Contact','Kontakt'],
+'Solicite um orçamento':['Solicite un presupuesto','Request a quote','Angebot anfordern'],
+'Criação':['Creación','Design','Gestaltung'],
+'Design e engenharia próprios':['Diseño e ingeniería propios','In-house design and engineering','Eigenes Design und Engineering'],
+'Impressão':['Impresión','Printing','Druck'],
+'Artes adequadas a cada processo':['Artes adaptadas a cada proceso','Artwork adapted to each process','Druckvorlagen für jedes Verfahren'],
+'Fabricação própria':['Fabricación propia','In-house manufacturing','Eigene Fertigung'],
+'Maquinário com tecnologia CNC':['Maquinaria con tecnología CNC','CNC machinery','Maschinenpark mit CNC-Technik'],
+'Logística':['Logística','Logistics','Logistik'],
+'Entrega conforme sua necessidade':['Entrega según su necesidad','Delivery tailored to your needs','Lieferung nach Ihrem Bedarf'],
+'Soluções para PDV desde 1989':['Soluciones para el punto de venta desde 1989','Point-of-sale solutions since 1989','Lösungen für den Point of Sale seit 1989'],
+'A Kazulo Displays é uma indústria e comércio de displays para ponto de venda, incluindo displays promocionais personalizados. Atuamos no segmento desde 1989, com foco em inovação tecnológica e mercadológica e no compromisso com a qualidade.':
+ ['Kazulo Displays es una empresa que fabrica y comercializa displays para el punto de venta, incluidos displays promocionales personalizados. Actuamos en el sector desde 1989, con foco en la innovación tecnológica y de mercado y en el compromiso con la calidad.',
+  'Kazulo Displays manufactures and sells point-of-sale displays, including custom promotional displays. We have been in the industry since 1989, focused on technological and market innovation and committed to quality.',
+  'Kazulo Displays fertigt und vertreibt Displays für den Point of Sale, einschließlich individueller Promotion-Displays. Seit 1989 sind wir in der Branche tätig – mit Fokus auf technologische und marktorientierte Innovation und einem klaren Bekenntnis zur Qualität.'],
+'Nossa estrutura fica em Valinhos/SP, em uma área de 20.000 m², onde reunimos criação, impressão, fabricação com maquinário próprio e logística.':
+ ['Nuestra estructura está en Valinhos/SP, Brasil, en un área de 20.000 m², donde reunimos creación, impresión, fabricación con maquinaria propia y logística.',
+  'Our facility is located in Valinhos, São Paulo, Brazil, on a 20,000 m² site that brings together design, printing, manufacturing with our own machinery, and logistics.',
+  'Unser Standort liegt in Valinhos (São Paulo, Brasilien) auf einer Fläche von 20.000 m². Dort vereinen wir Gestaltung, Druck, Fertigung mit eigenem Maschinenpark und Logistik.'],
+'Nossa missão':['Nuestra misión','Our mission','Unsere Mission'],
+'Prover excelência e o melhor serviço onde quer que atuemos, com responsabilidade social e sustentabilidade.':
+ ['Brindar excelencia y el mejor servicio dondequiera que actuemos, con responsabilidad social y sostenibilidad.','To deliver excellence and the best service wherever we operate, with social responsibility and sustainability.','Exzellenz und besten Service überall dort zu bieten, wo wir tätig sind – mit sozialer Verantwortung und Nachhaltigkeit.'],
+'Qualidade':['Calidad','Quality','Qualität'],
+'Proteção ambiental':['Protección ambiental','Environmental protection','Umweltschutz'],
+'Eficiência operacional':['Eficiencia operativa','Operational efficiency','Betriebliche Effizienz'],
+'Respeito humano':['Respeto humano','Respect for people','Respekt vor dem Menschen'],
+'Ética':['Ética','Ethics','Ethik'],
+'Compromisso':['Compromiso','Commitment','Verbindlichkeit'],
+'Fale com nossa equipe':['Hable con nuestro equipo','Talk to our team','Sprechen Sie mit uns'],
+'Ano de fundação':['Año de fundación','Year founded','Gründungsjahr'],
+'20.000 m²':['20.000 m²','20,000 m²','20.000 m²'],
+'De área em Valinhos/SP':['De área en Valinhos/SP','Site area in Valinhos, Brazil','Fläche in Valinhos, Brasilien'],
+'Marcas atendidas':['Marcas atendidas','Brands served','Betreute Marken'],
+'Linhas de produtos':['Líneas de productos','Product lines','Produktlinien'],
+'Linha de displays':['Línea de displays','Display range','Display-Sortiment'],
+'Nossos produtos':['Nuestros productos','Our products','Unsere Produkte'],
+'Displays desenvolvidos sob medida para cada marca, produto e ponto de venda.':['Displays desarrollados a medida para cada marca, producto y punto de venta.','Displays custom-developed for each brand, product and point of sale.','Displays, maßgeschneidert für jede Marke, jedes Produkt und jeden Point of Sale.'],
+'Do projeto à entrega':['Del proyecto a la entrega','From design to delivery','Vom Entwurf bis zur Lieferung'],
+'Todas as etapas em um só fornecedor, com controle de qualidade, prazo e custo.':['Todas las etapas con un solo proveedor, con control de calidad, plazos y costos.','Every stage with a single supplier, with full control of quality, lead time and cost.','Alle Schritte aus einer Hand – mit Kontrolle über Qualität, Termine und Kosten.'],
+'Design e engenharia de desenvolvimento para criar o display ideal para a sua marca e o seu produto.':['Diseño e ingeniería de desarrollo para crear el display ideal para su marca y su producto.','Design and development engineering to create the ideal display for your brand and product.','Design und Entwicklungs-Engineering für das ideale Display für Ihre Marke und Ihr Produkt.'],
+'Adequação das artes aos formatos e processos de impressão, com fidelidade de cores e acabamento.':['Adaptación de las artes a los formatos y procesos de impresión, con fidelidad de colores y acabado.','Artwork adapted to each format and printing process, with accurate colours and finish.','Anpassung der Druckvorlagen an Formate und Druckverfahren – mit farbgetreuem Ergebnis und sauberem Finish.'],
+'Maquinário':['Maquinaria','Machinery','Maschinenpark'],
+'Fabricação interna com maquinário próprio e equipamentos CNC, garantindo precisão e escala.':['Fabricación interna con maquinaria propia y equipos CNC, con precisión y escala.','In-house manufacturing with our own machinery and CNC equipment for precision and scale.','Eigene Fertigung mit unserem Maschinenpark und CNC-Anlagen – präzise und skalierbar.'],
+'Gerenciamento das entregas de acordo com as necessidades de cada cliente.':['Gestión de las entregas según las necesidades de cada cliente.','Delivery management according to each client’s needs.','Steuerung der Lieferungen nach den Anforderungen jedes Kunden.'],
+'Projetos realizados':['Proyectos realizados','Completed projects','Realisierte Projekte'],
+'Confira alguns dos displays que desenvolvemos e fabricamos para nossos clientes.':['Vea algunos de los displays que desarrollamos y fabricamos para nuestros clientes.','See some of the displays we have designed and manufactured for our clients.','Eine Auswahl der Displays, die wir für unsere Kunden entwickelt und gefertigt haben.'],
+'Carregar mais projetos':['Cargar más proyectos','Load more projects','Weitere Projekte laden'],
+'Marcas que confiam na Kazulo':['Marcas que confían en Kazulo','Brands that trust Kazulo','Marken, die Kazulo vertrauen'],
+'Sustentabilidade':['Sostenibilidad','Sustainability','Nachhaltigkeit'],
+'Ecológica desde a origem':['Ecológica desde el origen','Sustainable from the start','Ökologisch von Anfang an'],
+'A Kazulo nasceu na Fazenda São Pedro Apóstolo, em Valinhos/SP, em uma área de preservação ambiental. O respeito à natureza faz parte da nossa história.':
+ ['Kazulo nació en la Hacienda São Pedro Apóstolo, en Valinhos/SP, en un área de preservación ambiental. El respeto por la naturaleza es parte de nuestra historia.',
+  'Kazulo was founded on the São Pedro Apóstolo farm in Valinhos, Brazil, in an environmental preservation area. Respect for nature is part of our history.',
+  'Kazulo wurde auf der Fazenda São Pedro Apóstolo in Valinhos (Brasilien) gegründet, in einem Naturschutzgebiet. Respekt vor der Natur ist Teil unserer Geschichte.'],
+'Trabalhamos com uso racional de energia e reengenharia permanente dos processos, buscando racionalizar custos de fabricação e otimizar a logística, com responsabilidade social e ambiental.':
+ ['Trabajamos con uso racional de la energía y reingeniería permanente de los procesos, buscando racionalizar los costos de fabricación y optimizar la logística, con responsabilidad social y ambiental.',
+  'We use energy responsibly and continuously re-engineer our processes to streamline manufacturing costs and optimise logistics, with social and environmental responsibility.',
+  'Wir setzen auf einen sparsamen Energieeinsatz und optimieren unsere Prozesse fortlaufend, um Fertigungskosten zu senken und die Logistik zu verbessern – mit sozialer und ökologischer Verantwortung.'],
+'Conheça a Kazulo':['Conozca Kazulo','Get to know Kazulo','Lernen Sie Kazulo kennen'],
+'Fale conosco':['Contáctenos','Get in touch','Kontaktieren Sie uns'],
+'Telefone':['Teléfono','Phone','Telefon'],
+'WhatsApp Comercial':['WhatsApp Comercial','WhatsApp Sales','WhatsApp Vertrieb'],
+'WhatsApp Suprimentos (fornecedores)':['WhatsApp Compras (proveedores)','WhatsApp Purchasing (suppliers)','WhatsApp Einkauf (Lieferanten)'],
+'Endereço':['Dirección','Address','Adresse'],
+'Bairro Macuco, Valinhos/SP':['Barrio Macuco, Valinhos/SP – Brasil','Macuco, Valinhos – SP, Brazil','Macuco, Valinhos – SP, Brasilien'],
+'Nome *':['Nombre *','Name *','Name *'],
+'Empresa *':['Empresa *','Company *','Unternehmen *'],
+'Telefone / WhatsApp *':['Teléfono / WhatsApp *','Phone / WhatsApp *','Telefon / WhatsApp *'],
+'Produto de interesse':['Producto de interés','Product of interest','Gewünschtes Produkt'],
+'Mensagem':['Mensaje','Message','Nachricht'],
+'Ainda não sei / preciso de orientação':['Aún no lo sé / necesito orientación','Not sure yet / I need advice','Noch unklar / ich brauche Beratung'],
+'Enviar solicitação':['Enviar solicitud','Send request','Anfrage senden'],
+'Ao enviar, abriremos uma conversa no WhatsApp Comercial com os dados preenchidos.':['Al enviar, abriremos una conversación en el WhatsApp Comercial con los datos completados.','When you send, a WhatsApp chat with our sales team will open with your details filled in.','Beim Absenden öffnet sich ein WhatsApp-Chat mit unserem Vertrieb, in dem Ihre Angaben bereits eingetragen sind.'],
+'Conte sobre o produto, quantidades, prazo e pontos de venda.':['Cuéntenos sobre el producto, cantidades, plazo y puntos de venta.','Tell us about the product, quantities, deadline and points of sale.','Beschreiben Sie Produkt, Mengen, Termin und Verkaufsstellen.'],
+'Indústria e comércio de displays para PDV. Criação, impressão, fabricação própria e logística desde 1989.':['Fabricación y comercialización de displays para el punto de venta. Creación, impresión, fabricación propia y logística desde 1989.','Point-of-sale display manufacturer. Design, printing, in-house manufacturing and logistics since 1989.','Hersteller von Displays für den Point of Sale. Gestaltung, Druck, eigene Fertigung und Logistik seit 1989.'],
+'Institucional':['Institucional','Company','Unternehmen'],
+'Comercial: (19) 99325-1683':['Comercial: (19) 99325-1683','Sales: +55 19 99325-1683','Vertrieb: +55 19 99325-1683'],
+'Suprimentos: (19) 99381-0291':['Compras: (19) 99381-0291','Purchasing: +55 19 99381-0291','Einkauf: +55 19 99381-0291'],
+'Estrada Municipal Mário Covas, s/n, Km 4,1 · Macuco · Valinhos/SP':['Estrada Municipal Mário Covas, s/n, Km 4,1 · Macuco · Valinhos/SP – Brasil','Estrada Municipal Mário Covas, s/n, Km 4.1 · Macuco · Valinhos – SP, Brazil','Estrada Municipal Mário Covas, s/n, Km 4,1 · Macuco · Valinhos – SP, Brasilien'],
+'Kazulo Displays. Todos os direitos reservados.':['Kazulo Displays. Todos los derechos reservados.','Kazulo Displays. All rights reserved.','Kazulo Displays. Alle Rechte vorbehalten.'],
+'Voltar ao topo ↑':['Volver arriba ↑','Back to top ↑','Nach oben ↑'],
+'Dúvidas frequentes':['Dudas frecuentes','FAQ','Häufige Fragen'],
+'Perguntas frequentes':['Preguntas frecuentes','Frequently asked questions','Häufig gestellte Fragen'],
+'O que a Kazulo Displays faz?':['¿Qué hace Kazulo Displays?','What does Kazulo Displays do?','Was macht Kazulo Displays?'],
+'Desenvolvemos e fabricamos displays para ponto de venda desde 1989. Cuidamos de todas as etapas: criação, impressão, fabricação com maquinário próprio e logística de entrega.':['Desarrollamos y fabricamos displays para el punto de venta desde 1989. Nos encargamos de todas las etapas: creación, impresión, fabricación con maquinaria propia y logística de entrega.','We have been designing and manufacturing point-of-sale displays since 1989. We handle every stage: design, printing, manufacturing with our own machinery and delivery logistics.','Wir entwickeln und fertigen seit 1989 Displays für den Point of Sale. Wir übernehmen alle Schritte: Gestaltung, Druck, Fertigung mit eigenem Maschinenpark und Lieferlogistik.'],
+'Vocês desenvolvem projetos sob medida?':['¿Desarrollan proyectos a medida?','Do you develop custom projects?','Entwickeln Sie Projekte nach Maß?'],
+'Sim. Cada display é desenvolvido para a marca, o produto e o ponto de venda do cliente. Também temos uma linha de projetos especiais para desafios específicos.':['Sí. Cada display se desarrolla para la marca, el producto y el punto de venta del cliente. También tenemos una línea de proyectos especiales para desafíos específicos.','Yes. Every display is developed for the client’s brand, product and point of sale. We also have a special projects line for specific challenges.','Ja. Jedes Display wird für Marke, Produkt und Verkaufsstelle des Kunden entwickelt. Für besondere Anforderungen gibt es zudem unsere Sonderprojekte.'],
+'Como solicito um orçamento?':['¿Cómo solicito un presupuesto?','How do I request a quote?','Wie fordere ich ein Angebot an?'],
+'Preencha o formulário desta página ou fale com o comercial pelo WhatsApp (19) 99325-1683. Informe o produto, a quantidade estimada, o prazo e os pontos de venda.':['Complete el formulario de esta página o hable con el área comercial por WhatsApp +55 19 99325-1683. Indique el producto, la cantidad estimada, el plazo y los puntos de venta.','Fill in the form on this page or contact our sales team on WhatsApp +55 19 99325-1683. Tell us the product, estimated quantity, deadline and points of sale.','Füllen Sie das Formular auf dieser Seite aus oder schreiben Sie unserem Vertrieb per WhatsApp an +55 19 99325-1683. Nennen Sie Produkt, geschätzte Menge, Termin und Verkaufsstellen.'],
+'Sou fornecedor. Como falo com a Kazulo?':['Soy proveedor. ¿Cómo contacto a Kazulo?','I am a supplier. How do I contact Kazulo?','Ich bin Lieferant. Wie erreiche ich Kazulo?'],
+'Fale com o setor de Suprimentos pelo WhatsApp (19) 99381-0291 ou escolha o assunto "Sou fornecedor" no formulário.':['Hable con el área de Compras por WhatsApp +55 19 99381-0291 o elija el asunto "Soy proveedor" en el formulario.','Contact our Purchasing department on WhatsApp +55 19 99381-0291 or choose the subject "I am a supplier" in the form.','Wenden Sie sich per WhatsApp an unseren Einkauf unter +55 19 99381-0291 oder wählen Sie im Formular den Betreff „Ich bin Lieferant".'],
+'Como faço para trabalhar na Kazulo?':['¿Cómo puedo trabajar en Kazulo?','How can I work at Kazulo?','Wie kann ich bei Kazulo arbeiten?'],
+'Escolha o assunto "Trabalhe conosco" no formulário e conte sobre a sua experiência. Nossa equipe entrará em contato quando houver uma vaga compatível.':['Elija el asunto "Trabaje con nosotros" en el formulario y cuéntenos sobre su experiencia. Nuestro equipo se pondrá en contacto cuando haya una vacante compatible.','Choose the subject "Careers" in the form and tell us about your experience. Our team will contact you when a suitable position opens.','Wählen Sie im Formular den Betreff „Karriere" und erzählen Sie uns von Ihrer Erfahrung. Wir melden uns, sobald eine passende Stelle frei ist.'],
+'Assunto *':['Asunto *','Subject *','Betreff *'],
+'Segmento *':['Segmento *','Industry *','Branche *'],
+'Solicitar orçamento':['Solicitar presupuesto','Request a quote','Angebot anfordern'],
+'Sou fornecedor':['Soy proveedor','I am a supplier','Ich bin Lieferant'],
+'Trabalhe conosco':['Trabaje con nosotros','Careers','Karriere'],
+'Outros assuntos':['Otros asuntos','Other','Sonstiges'],
+'Alimentos':['Alimentos','Food','Lebensmittel'],
+'Bebidas':['Bebidas','Beverages','Getränke'],
+'Ferramentas':['Herramientas','Tools','Werkzeuge'],
+'Construção':['Construcción','Construction','Bau'],
+'Automotivo':['Automotriz','Automotive','Automobil'],
+'Pet':['Mascotas','Pet','Heimtier'],
+'Higiene e limpeza':['Higiene y limpieza','Personal care and cleaning','Hygiene und Reinigung'],
+'Elétrico e iluminação':['Eléctrico e iluminación','Electrical and lighting','Elektro und Beleuchtung'],
+'Outros':['Otros','Other','Sonstige'],
+'Concordo com o uso dos meus dados para retorno do contato, conforme a':['Acepto el uso de mis datos para responder a mi contacto, según la','I agree to the use of my data to reply to my enquiry, as described in the','Ich stimme der Nutzung meiner Daten zur Beantwortung meiner Anfrage gemäß der'],
+'Política de Privacidade':['Política de Privacidad','Privacy Policy','Datenschutzerklärung'],
+'.':['.','.',' zu.'],
+'Os dados enviados pelo formulário (nome, empresa, e-mail, telefone e mensagem) são usados somente para responder à sua solicitação e dar andamento ao atendimento comercial.':['Los datos enviados por el formulario (nombre, empresa, e-mail, teléfono y mensaje) se utilizan solo para responder a su solicitud y dar seguimiento a la atención comercial.','The data sent through the form (name, company, e-mail, phone and message) is used only to reply to your request and follow up on your enquiry.','Die über das Formular übermittelten Daten (Name, Unternehmen, E-Mail, Telefon und Nachricht) werden ausschließlich zur Beantwortung Ihrer Anfrage und zur weiteren Betreuung verwendet.'],
+'Não vendemos nem compartilhamos seus dados com terceiros para fins de marketing. O envio é feito pelo WhatsApp, e as informações ficam apenas com a nossa equipe.':['No vendemos ni compartimos sus datos con terceros con fines de marketing. El envío se realiza por WhatsApp y la información queda solo con nuestro equipo.','We do not sell or share your data with third parties for marketing purposes. Your message is sent via WhatsApp and the information stays with our team only.','Wir verkaufen Ihre Daten nicht und geben sie nicht zu Marketingzwecken an Dritte weiter. Die Übermittlung erfolgt per WhatsApp, die Informationen verbleiben ausschließlich bei unserem Team.'],
+'Você pode pedir a qualquer momento a consulta, correção ou exclusão dos seus dados pelos nossos canais de contato, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).':['Puede solicitar en cualquier momento la consulta, corrección o eliminación de sus datos por nuestros canales de contacto, según la Ley General de Protección de Datos de Brasil (Ley nº 13.709/2018).','You may request access to, correction or deletion of your data at any time through our contact channels, under Brazil’s General Data Protection Law (Law No. 13,709/2018).','Sie können jederzeit über unsere Kontaktkanäle Auskunft, Berichtigung oder Löschung Ihrer Daten verlangen – gemäß dem brasilianischen Datenschutzgesetz (Gesetz Nr. 13.709/2018).'],
+'Kazulo Displays: displays personalizados para PDV':['Kazulo Displays: displays personalizados para el punto de venta','Kazulo Displays: custom point-of-sale displays','Kazulo Displays: individuelle Displays für den Point of Sale'],
+'Fabricação própria':['Fabricación propia','In-house manufacturing','Eigene Fertigung'],
+'Do corte a laser à pintura, tudo dentro de casa':['Del corte láser a la pintura, todo en casa','From laser cutting to painting, all in-house','Vom Laserschneiden bis zur Lackierung – alles im eigenen Haus'],
+'Estrutura industrial completa em Valinhos/SP, com corte a laser de chapas e tubos, dobra CNC e linha de pintura automatizada.':['Estructura industrial completa en Valinhos/SP, con corte láser de chapas y tubos, plegado CNC y línea de pintura automatizada.','A complete industrial facility in Valinhos, Brazil, with laser cutting of sheets and tubes, CNC bending and an automated painting line.','Komplette Industrieanlage in Valinhos (Brasilien) mit Laserschneiden von Blechen und Rohren, CNC-Biegen und automatisierter Lackierlinie.'],
+'Conheça a fábrica':['Conozca la fábrica','See our factory','Unsere Fertigung'],
+'Fábrica':['Fábrica','Factory','Fertigung'],
+'Nossa fábrica':['Nuestra fábrica','Our factory','Unsere Fertigung'],
+'Corte a laser, dobra CNC e pintura':['Corte láser, plegado CNC y pintura','Laser cutting, CNC bending and painting','Laserschneiden, CNC-Biegen und Lackierung'],
+'Parque fabril próprio com corte a laser de chapas e tubos, dobradeiras CNC e linha de pintura.':['Planta propia con corte láser de chapas y tubos, plegadoras CNC y línea de pintura.','Our own plant with laser cutting of sheets and tubes, CNC press brakes and a painting line.','Eigenes Werk mit Laserschneiden von Blechen und Rohren, CNC-Abkantpressen und Lackierlinie.'],
+'Produção própria, do início ao fim':['Producción propia, de principio a fin','In-house production from start to finish','Eigene Produktion von Anfang bis Ende'],
+'Equipamentos modernos e equipe própria para garantir precisão, qualidade e prazo em cada projeto.':['Equipos modernos y equipo propio para garantizar precisión, calidad y plazo en cada proyecto.','Modern equipment and our own team to ensure precision, quality and on-time delivery on every project.','Moderne Anlagen und ein eigenes Team für Präzision, Qualität und Termintreue in jedem Projekt.'],
+'Corte a laser e pintura automatizada':['Corte láser y pintura automatizada','Laser cutting and automated painting','Laserschneiden und automatisierte Lackierung'],
+'Corte a laser de chapas':['Corte láser de chapas','Sheet laser cutting','Laserschneiden von Blechen'],
+'Recortes precisos em chapas metálicas, com acabamento limpo.':['Cortes precisos en chapas metálicas, con acabado limpio.','Precise cuts in sheet metal with a clean finish.','Präzise Zuschnitte aus Blech mit sauberer Kante.'],
+'Corte a laser de tubos':['Corte láser de tubos','Tube laser cutting','Laserschneiden von Rohren'],
+'Cortes e furações em tubos com exatidão.':['Cortes y perforaciones en tubos con exactitud.','Accurate cuts and holes in tubes.','Exakte Schnitte und Bohrungen in Rohren.'],
+'Dobra CNC':['Plegado CNC','CNC bending','CNC-Biegen'],
+'Dobradeiras com comando numérico para peças padronizadas.':['Plegadoras con control numérico para piezas estandarizadas.','CNC press brakes for consistent, standardised parts.','CNC-Abkantpressen für gleichbleibende Bauteile.'],
+'Pintura automatizada':['Pintura automatizada','Automated painting','Automatisierte Lackierung'],
+'Linha com pistolas automáticas e transportador aéreo para acabamento uniforme.':['Línea con pistolas automáticas y transportador aéreo para un acabado uniforme.','A line with automatic spray guns and an overhead conveyor for an even finish.','Linie mit automatischen Sprühpistolen und Hängeförderer für ein gleichmäßiges Finish.'],
+'Montagem e expedição':['Montaje y despacho','Assembly and shipping','Montage und Versand'],
+'Displays montados e conferidos antes de seguir para o cliente.':['Displays montados y revisados antes de enviarse al cliente.','Displays are assembled and checked before they ship to the client.','Displays werden montiert und geprüft, bevor sie zum Kunden gehen.'],
+'Visão geral da fábrica':['Vista general de la fábrica','Factory overview','Blick in die Fertigung'],
+'Dobradeiras CNC':['Plegadoras CNC','CNC press brakes','CNC-Abkantpressen'],
+'Linha de pintura':['Línea de pintura','Painting line','Lackierlinie'],
+'Cabeçote de corte a laser':['Cabezal de corte láser','Laser cutting head','Laserschneidkopf'],
+'Área de produção e montagem':['Área de producción y montaje','Production and assembly area','Produktions- und Montagebereich'],
+'Linha de produção':['Línea de producción','Production line','Produktionslinie'],
+'Seu próximo display começa aqui':['Su próximo display empieza aquí','Your next display starts here','Ihr nächstes Display beginnt hier'],
+'Fale com nossa equipe comercial e receba uma proposta para o seu projeto.':['Hable con nuestro equipo comercial y reciba una propuesta para su proyecto.','Talk to our sales team and get a proposal for your project.','Sprechen Sie mit unserem Vertrieb und erhalten Sie ein Angebot für Ihr Projekt.'],
+'Chamar no WhatsApp':['Escribir por WhatsApp','Chat on WhatsApp','Per WhatsApp schreiben'],
+'Como conheceu a Kazulo?':['¿Cómo conoció Kazulo?','How did you hear about Kazulo?','Wie sind Sie auf Kazulo aufmerksam geworden?'],
+'Pesquisa no Google':['Búsqueda en Google','Google search','Google-Suche'],
+'Indicação':['Recomendación','Referral','Empfehlung'],
+'Feira ou evento':['Feria o evento','Trade show or event','Messe oder Veranstaltung'],
+'Já sou cliente':['Ya soy cliente','I am already a client','Ich bin bereits Kunde'],
+'Outro':['Otro','Other','Sonstiges'],
+'Usamos cookies para melhorar sua experiência e lembrar suas preferências, como o idioma. Saiba mais na nossa':['Usamos cookies para mejorar su experiencia y recordar sus preferencias, como el idioma. Más información en nuestra','We use cookies to improve your experience and remember your preferences, such as language. Learn more in our','Wir verwenden Cookies, um Ihre Nutzung zu verbessern und Einstellungen wie die Sprache zu speichern. Mehr dazu in unserer'],
+'Entendi':['Entendido','Got it','Verstanden'],
+'Displays personalizados para PDV | Kazulo Displays':['Kazulo Displays | Displays para el punto de venta desde 1989','Kazulo Displays | Point-of-sale displays since 1989','Kazulo Displays | Displays für den Point of Sale seit 1989']
+};
+// textos usados pelo script
+const UI={
+ verProjetos:{pt:'Ver projetos',es:'Ver proyectos',en:'View projects',de:'Projekte ansehen'},
+ todos:{pt:'Todos',es:'Todos',en:'All',de:'Alle'},
+ de:{pt:'de',es:'de',en:'of',de:'von'},
+ wppSite:{pt:'Olá! Vim pelo site e gostaria de um orçamento.',es:'¡Hola! Vengo del sitio web y me gustaría un presupuesto.',en:'Hello! I found you through your website and would like a quote.',de:'Hallo! Ich komme über Ihre Website und hätte gern ein Angebot.'},
+ campos2:{pt:['Assunto','Segmento','Como conheceu'],es:['Asunto','Segmento','Cómo nos conoció'],en:['Subject','Industry','How they found us'],de:['Betreff','Branche','Aufmerksam geworden durch']},
+ campos:{pt:['Nome','Empresa','E-mail','Telefone','Produto','Mensagem','Idioma'],es:['Nombre','Empresa','E-mail','Teléfono','Producto','Mensaje','Idioma'],en:['Name','Company','E-mail','Phone','Product','Message','Language'],de:['Name','Unternehmen','E-Mail','Telefon','Produkt','Nachricht','Sprache']}
+};
+const PROD_TXT={
+ es:[['Dispensador','Organiza y repone el producto de forma práctica, ideal para artículos de alta rotación.'],['Display Isla','Exhibición de 360° en el centro del pasillo, con máxima visibilidad.'],['Display de Mostrador','Compacto y estratégico junto a la caja, para compras por impulso.'],['Display Modular','Estructura configurable que se adapta a diferentes tiendas y surtidos.'],['Display de Piso / Cross','Punto extra de exhibición con fuerte presencia de marca en la tienda.'],['Proyectos Especiales','Soluciones exclusivas desarrolladas para desafíos específicos.'],['Ambientación de Eventos','Estructuras y escenografía para ferias, lanzamientos y activaciones.'],['Movimentación','Soluciones para el transporte y la movimentación de productos y materiales.']],
+ en:[['Dispenser','Organises and restocks products easily – ideal for fast-moving items.'],['Island Display','360° display in the middle of the aisle for maximum visibility.'],['Counter Display','Compact and strategic next to the checkout to drive impulse purchases.'],['Modular Display','Configurable structure that adapts to different stores and product mixes.'],['Floor Display / Cross','Extra display point with a strong brand presence in store.'],['Special Projects','Exclusive solutions developed for specific challenges.'],['Event Setup','Structures and set design for trade shows, launches and activations.'],['Material Handling','Solutions for transporting and handling products and materials.']],
+ de:[['Spender','Ordnet und füllt Produkte einfach nach – ideal für Schnelldreher.'],['Insel-Display','360°-Präsentation mitten im Gang für maximale Sichtbarkeit.'],['Thekendisplay','Kompakt und strategisch an der Kasse platziert – für Impulskäufe.'],['Modulares Display','Konfigurierbare Struktur, die sich an verschiedene Märkte und Sortimente anpasst.'],['Bodendisplay / Cross','Zusätzliche Platzierung mit starker Markenpräsenz im Markt.'],['Sonderprojekte','Exklusive Lösungen für besondere Anforderungen.'],['Eventausstattung','Aufbauten und Szenografie für Messen, Produkteinführungen und Aktionen.'],['Materialtransport','Lösungen für den Transport und das Handling von Produkten und Materialien.']]
+};
+let LANG='pt';
+const ui=k=>UI[k][LANG];
+const pNome=i=>LANG==='pt'?produtos[i].n:PROD_TXT[LANG][i][0];
+const pDesc=i=>LANG==='pt'?produtos[i].d:PROD_TXT[LANG][i][1];
+const IDX={es:0,en:1,de:2};
+function traduzirPagina(){
+  const tr=pt=>LANG==='pt'||!TXT[pt]?pt:TXT[pt][IDX[LANG]];
+  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,style,#gradeProd,#filtros,#tipo,#rodProd')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  let n;while(n=w.nextNode()){if(n.__pt===undefined){const t=n.nodeValue.trim();if(!t||!TXT[t])continue;n.__pt=t;n.__pre=n.nodeValue.match(/^\s*/)[0];n.__pos=n.nodeValue.match(/\s*$/)[0]}n.nodeValue=n.__pre+tr(n.__pt)+n.__pos}
+  document.querySelectorAll('[placeholder]').forEach(el=>{el.__pt=el.__pt||el.getAttribute('placeholder');el.setAttribute('placeholder',tr(el.__pt))});
+  document.querySelectorAll('#tipo option').forEach(o=>{o.__pt=o.__pt||o.textContent});
+  document.title=tr('Displays personalizados para PDV | Kazulo Displays');
+  document.documentElement.lang={pt:'pt-BR',es:'es',en:'en',de:'de'}[LANG];
+}
+function mudarIdioma(l){
+  LANG=IDIOMAS[l]?l:'pt';
+  try{localStorage.setItem('kazulo-idioma',LANG)}catch(e){}
+  traduzirPagina();
+  if(typeof renderTudo==='function')renderTudo();
+  document.querySelectorAll('.idiomas button').forEach(b=>b.classList.toggle('on',b.dataset.l===LANG));
+  const w=document.querySelector('.wpp');if(w)w.href='https://api.whatsapp.com/send?phone=5519993251683&text='+encodeURIComponent(ui('wppSite'));
+}
+function idiomaInicial(){
+  const u=new URLSearchParams(location.search).get('lang');if(u&&IDIOMAS[u])return u;
+  try{const s=localStorage.getItem('kazulo-idioma');if(s&&IDIOMAS[s])return s}catch(e){}
+  const n=(navigator.language||'pt').slice(0,2).toLowerCase();return IDIOMAS[n]?n:'pt';
+}
+
+/* Redes sociais */
+const redes=[
+ ['LinkedIn','https://www.linkedin.com/company/kazulo','<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3 0-3-1.85-3s-2.13 1.45-2.13 2.9V21H9z"/></svg>'],
+ ['Instagram','https://www.instagram.com/kazulo','<svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.06C4.3 2.2 2.2 4.3 2.06 7.9 2 9 2 9.3 2 12s0 3 .06 4.1c.15 3.6 2.24 5.7 5.84 5.84C9 22 9.3 22 12 22s3 0 4.1-.06c3.6-.15 5.7-2.24 5.84-5.84C22 15 22 14.7 22 12s0-3-.06-4.1C21.8 4.3 19.7 2.2 16.1 2.06 15 2 14.7 2 12 2zm0 1.8c2.67 0 3 0 4.04.06 2.7.12 3.97 1.4 4.1 4.1.04 1.05.05 1.37.05 4.04s0 3-.05 4.04c-.13 2.7-1.4 3.97-4.1 4.1-1.05.04-1.37.05-4.04.05s-3 0-4.04-.05c-2.71-.13-3.97-1.41-4.1-4.1C3.81 15 3.8 14.67 3.8 12s0-3 .06-4.04c.12-2.7 1.4-3.98 4.1-4.1C9 3.81 9.33 3.8 12 3.8z"/></svg>'],
+ ['X','https://x.com/kazulo','<svg viewBox="0 0 24 24"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.2h1.7L7.4 4.73H5.58z"/></svg>']
+];
+['sociaisTopo','sociaisRodape'].forEach(id=>document.getElementById(id).innerHTML=redes.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener" aria-label="${r[0]}" title="${r[0]}">${r[2]}</a>`).join(''));
+
+/* Banner */
+const slides=document.getElementById('slides'),pts=document.getElementById('pontos'),nS=slides.children.length;let sAt=0,tm;
+pts.innerHTML=[...Array(nS)].map((_,i)=>`<button aria-label="Banner ${i+1}"></button>`).join('');
+const irPara=i=>{sAt=(i+nS)%nS;[...slides.children].forEach((s,j)=>s.classList.toggle('ativo',j===sAt));[...pts.children].forEach((b,j)=>b.classList.toggle('on',j===sAt));clearInterval(tm);tm=setInterval(()=>irPara(sAt+1),sAt===0?11400:6000)};
+[...pts.children].forEach((b,i)=>b.onclick=()=>irPara(i));
+document.querySelector('.banner .ant').onclick=()=>irPara(sAt-1);
+document.querySelector('.banner .prox').onclick=()=>irPara(sAt+1);
+irPara(0);
+
+/* Produtos */
+const produtos=[
+ {n:'Dispensador',d:'Organiza e repõe o produto de forma prática, ideal para itens de giro rápido.',c:'3f2456431fe43e4f31e49c57198b3a01',g:['63a4e9e61d84568181b76e387d52b0ed','a88b192a8f03092f1e92a7aee97fc6e7']},
+ {n:'Display Ilha',d:'Exposição em 360° no centro do corredor, com máxima visibilidade.',c:'d2f87cba9485769cea0db28b7e049cba',g:['a0ae3388b48cd6e8f9fd1458a2902e40','5e71ecac2ae49be70851fbe39802153e','83ef3d7aa6002165c600209f3d24faa3','0f2b1f76cf5cbf9f6fc256b1a5ec7306','94f68c57ca4aea2d1e6cf41960ba1993','fc00f41eab23cda62041f66cc3f0dfbc','cbcde375c4786e68ebb14b67478a0d41','2960aefd76d9c5059a908afeb3526ed0','632eff69edc97933e089761d1537941c']},
+ {n:'Display de Balcão',d:'Compacto e estratégico junto ao caixa, para compras por impulso.',c:'673ce53029374bb4ca6b0877b39fdbda',g:['a49d996b410c457713c01df7dfa7b69c','282f1b7e397263914f5b57a7c607f61e','7ca624d8618961428333b6cff7848b39','5804a0c5457603d901d2b8715b1def85','2dfad0429dcead13d8d79e2aa6e15b21','a878f96441cfb10366be74b05baa9477','d71ddbff6e034d1553d7346b48370cf8','9d38f4dbdc923590a6f9b67c9045fac1','26e60b798c76081be1774c8ea6b925c8','3deb4a03f071d1910e6202181f7c4338','899dda68b26c135f14156d7868c205a0','9088107bab543a7dabcf560c87044f3b','c7c7ee47dab5e67dc9351ebb3a9c15d4','160d3e614b30b4d447d74de96407433c','96740a040672847244b33e00add34d4c','e91d3394cfed468e5560f331d320f6d0']},
+ {n:'Display Modular',d:'Estrutura configurável que se adapta a diferentes lojas e mix de produtos.',c:'a0a1fcfae4fbd6cf0db6720573ec6640',g:['ede14d468da301cbd37bdb81adcd6de8','2c3d21ba34baaa5ef32ba4242388d381','578428229a3a1350f52d8437a216a06a','79d3d98dc8a7ef9c7e22e00b881b2d8e','88718f3691cd262b152a7f89c1c0eed6','8a7a9c95fe077fbaa4ad61564a8f64a2','e3f0a0f4bf2957b788e84f3d7cda417a','bdd6c4eac7a79bfc91515ed72a0c0f11','adcd634895b2a616d2174b6f7fc8d51a']},
+ {n:'Display de Chão / Cross',d:'Ponto extra de exposição com forte presença de marca na loja.',c:'b0057bb0de8f7deda85e13b048ef4aa3',g:['b33f5ae59bfa2bfc75c66707b99592eb','6285d60749ea3ad9a8a45abfce2a83b4','224883ef5aa379c2cefee49438ae8263','3130bd4f0fef57c0322342c8ad0a8dab','5b9ac60bcbf155da2561d0b0b016265f','5b191ce0040d4b1d999392502cda3bfd','c427ebf127077fa8f58df844a5fe3638','6109428c437c9d1365a20ffa8e99cc37','3070d369505abf3bc07d533a518aba55','de4c5f9484d593f0a135533be43a8ab5','257dd46b856dac9e2917e42f536963d6','7bcae1358212d66a7e6dd5c2b4dcc2a2','9f5ea1b765491f2fc4aa9ba38443a3da','d128b286cd484c55599306872b16a25e','52c0ae932e0be4d5966d887cd33e4c75','46be9de513995e1afe88ff9c59ae3d72','b0f2848f2c3c4d8d2818ea4be6fd87c4','7edad6cb5996a740ae222423a9b8c52e','7ea69508c55c18dbd6976fb1e9854ff1','d625460e41041bf9921945159a29f234','001f1c158d07050a603ed4ea00ae9916','0b48cc875c6466d5fa680e1c16d652f4','b765cb310a87bb9a133618bc3b702222','8fb343e854a738701d35dd9cd6717126','5a93aea8603a65aee35664e813326ccf','c9a8d64d28eeb53700931b1325fdf87f','a3f450fb382a1c91bd136462648cc920','e67e7c43c52e0384d020ea37635b48b2','248316390e4d5c0de0c33841eeb76d6b','313ecfaec8ac95c08c0d95f783281f31','d898b4be68a4c6286016a84be2f1680b','35162d74d2910f6874a605697d0554b4']},
+ {n:'Projetos Especiais',d:'Soluções exclusivas desenvolvidas para desafios específicos.',c:'6aa93d5b81f27fd2f8de30ef91972ae9',g:['ecb44c143c50598a528b8d53309484f7','2bf24613d7387b7f823a95e573d97b2e','9edf2aab75767665af3c8e9f0c5eecdc','778a361d18837e1193b888b87e35d28d','06a12ee9f82f2bba4ee45fa1bb99f917','28f34da59f6bbf058e50ddbbb92dad31','4ebdc07e180c95a54e9ea95c26d06969']},
+ {n:'Ambientação de Eventos',d:'Estruturas e cenografia para feiras, lançamentos e ativações.',c:'9ff5bc2bf996f09bb65a0841680345c1',g:['ce5565f2bd7b258705e47e7b7aba5f62','7f0bd52862c7350531c2f928ab68301c','681506a8cd4c58bbe599098aaea11156','06278cb071fd51e2ceffa75dc1f44479','65f5c5d0036ee28655e5842869508da9','8332c1acf8946ec07e42aba1cfddf439','ed320b523428aa2b18cf5576bd3a6a23','09d442a195bb9da79ae82c272e72d229','6008a7e3a37cc112e4870c1e7da0b7b0','b872e55fda355f76eb01eebb40a76e2a','13388dbb14b33d43f714bf9b55fce8f0']},
+ {n:'Movimentação',d:'Soluções para transporte e movimentação de produtos e materiais.',c:'cb383faa84a19d16a09341260fcc5029',g:['4f223b12d4d6158b303368d219131fda','7e097998c347ba6adcf159c1e5372eb4','1c3add3b53d024cdd620056b7643f644','856a5e9c228059cd892e75218082e544','92ca01d53ddc9673b2ed85b1d81e0994','7c91e06fb3bea99794be67ffe6b39856']}
+];
+const capa=h=>'img/produtos/'+h+'.jpg', grande=h=>'img/produtos/grande/'+h+'.jpg';
+function renderProdutos(){
+ document.getElementById('gradeProd').innerHTML=produtos.map((p,i)=>`
+ <div class="card"><div class="foto"><img src="${capa(p.c)}" alt="${pNome(i)}" loading="lazy"></div>
+ <div class="info"><h3>${pNome(i)}</h3><p>${pDesc(i)}</p><a href="#portfolio" class="btn btn-borda" data-p="${i}">${ui('verProjetos')} (${p.g.length+1})</a></div></div>`).join('');
+ const sel=document.getElementById('tipo'),v=sel.selectedIndex;
+ sel.innerHTML=`<option>${({pt:'Ainda não sei / preciso de orientação',es:'Aún no lo sé / necesito orientación',en:'Not sure yet / I need advice',de:'Noch unklar / ich brauche Beratung'})[LANG]}</option>`+produtos.map((p,i)=>`<option>${pNome(i)}</option>`).join('');
+ sel.selectedIndex=Math.max(0,v);
+ document.getElementById('rodProd').innerHTML=produtos.map((p,i)=>`<li><a href="#produtos">${pNome(i)}</a></li>`).join('');
+ document.querySelectorAll('.card .btn').forEach(a=>a.addEventListener('click',()=>{filtrar(a.dataset.p);sel.selectedIndex=+a.dataset.p+1}));
+}
+
+/* Portfólio */
+const fotos=[];produtos.forEach((p,pi)=>{fotos.push({s:capa(p.c),pi});p.g.forEach(h=>fotos.push({s:grande(h),pi}))});
+const gal=document.getElementById('galeria'),fil=document.getElementById('filtros'),btnMais=document.getElementById('btnMais');
+gal.innerHTML=fotos.map((f,i)=>`<figure data-i="${i}" data-p="${f.pi}"><img src="${f.s}" alt="" loading="lazy"></figure>`).join('');
+let filtro='todos',limite=20,vis=[];
+function renderFiltros(){
+ fil.innerHTML=`<button data-p="todos">${ui('todos')} (${fotos.length})</button>`+produtos.map((p,i)=>`<button data-p="${i}">${pNome(i)} (${p.g.length+1})</button>`).join('');
+ fil.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.p===filtro));
+ gal.querySelectorAll('figure img').forEach(im=>im.alt=pNome(+im.parentElement.dataset.p));
+}
+function aplicar(){vis=[];gal.querySelectorAll('figure').forEach(f=>{const ok=filtro==='todos'||f.dataset.p===filtro;if(ok)vis.push(+f.dataset.i);f.classList.toggle('oculta',!ok||vis.length>limite)});btnMais.parentElement.style.display=vis.length>limite?'block':'none'}
+const filtrar=p=>{filtro=p;limite=20;fil.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));aplicar()};
+fil.onclick=e=>{const b=e.target.closest('button');if(b)filtrar(b.dataset.p)};
+btnMais.onclick=()=>{limite+=20;aplicar()};
+aplicar();
+
+/* Lightbox */
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbLeg=document.getElementById('lbLeg');let lAt=0;
+let lbLista=[];
+const mostrar=pos=>{lAt=(pos+lbLista.length)%lbLista.length;const f=lbLista[lAt];lbImg.src=f.s;lbLeg.textContent=`${f.leg()} — ${lAt+1} ${ui('de')} ${lbLista.length}`;lb.classList.add('aberto')};
+const abrir=pos=>{lbLista=vis.map(i=>({s:fotos[i].s,leg:()=>pNome(fotos[i].pi)}));mostrar(pos)};
+gal.onclick=e=>{const f=e.target.closest('figure');if(f)abrir(vis.indexOf(+f.dataset.i))};
+lb.querySelector('.fechar').onclick=()=>lb.classList.remove('aberto');
+lb.querySelector('.ant').onclick=()=>mostrar(lAt-1);
+lb.querySelector('.prox').onclick=()=>mostrar(lAt+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('aberto')};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('aberto'))return;if(e.key==='Escape')lb.classList.remove('aberto');if(e.key==='ArrowLeft')mostrar(lAt-1);if(e.key==='ArrowRight')mostrar(lAt+1)});
+
+/* Galeria da fábrica */
+const fab=[['fabrica-visao-geral','Visão geral da fábrica'],['corte-laser-tubos','Corte a laser de tubos'],['corte-laser-chapas','Corte a laser de chapas'],['dobradeiras-cnc','Dobradeiras CNC'],['linha-pintura','Linha de pintura'],['corte-laser-cabecote','Cabeçote de corte a laser'],['fabrica-producao-montagem','Área de produção e montagem'],['fabrica-linha-producao','Linha de produção']];
+const fabTxt=pt=>LANG==='pt'||!TXT[pt]?pt:TXT[pt][IDX[LANG]];
+const FABIMG=n=>'img/fabrica/'+n+'.jpg';
+function renderFabrica(){
+ document.getElementById('fabGrade').innerHTML=fab.map((f,i)=>`<figure class="${i===0?'dest':''}" data-i="${i}"><img src="${FABIMG(f[0])}" alt="${fabTxt(f[1])}" loading="lazy"><figcaption>${fabTxt(f[1])}</figcaption></figure>`).join('');
+}
+document.getElementById('fabGrade').onclick=e=>{const f=e.target.closest('figure');if(!f)return;lbLista=fab.map(x=>({s:FABIMG(x[0]),leg:()=>fabTxt(x[1])}));mostrar(+f.dataset.i)};
+
+/* Clientes */
+const clientes=["coca-cola-1627414417.png", "mars-incorporated-2019-logo-1627414781.png", "4b610eaf4d1fe7cb086ce8fa5df38e14.png", "makita-1675877077.png", "karcher-1675876600.png", "h880-0120-landscape-branco-1627413502.png", "saint-gobain-logo-1627413199.png", "quartzolit-1675447588.png", "vedacit-logo-1675444961.png", "legrand-1675876730.png", "heliar1-1675876417.png", "logo-motul-cmyk-convertido-1627414635.png", "reckitt-2021svg-1675447342.png", "femsa-1675875880.jpg", "testeira-display-chao-24-ganchos-duplaface-3195x150-10mm-1627412374-1675444679.png", "12e46354b65fb2a34d60274bbb86d967.jpg", "37f2b06791fa5796a4f35b92914b71ba.jpg", "a74c4317355b80088a97a2ffc4067736.jpg", "amatools-1675874104.jpg", "b5e75111f35a64d7812a09af0572e2e1.jpg", "bc2a7150ef89326ba9059fdfa1fd4017.jpg", "bca367494593d25504a2debeca34fb2a.jpg", "belenus-1675874905.jpg", "belzer-1675877671.png", "c5f52306151fb5b5e5333bca06618e13.jpg", "display-wet-ii-kazulo-af-curvas-1627412731.png", "dori-c0170-c0201-c0202-c0203-grafica-da-lateral-850x212mm-1627413664.png", "logo-1627414030.png", "logo-lolly-1675447800.png", "marcas-silk-1675445069.png", "sata-1675877829.png", "solar-1675876079.jpg", "testeira-display-chao-24-ganchos-duplaface-3195x150-10mm-1627412374-1675444829.png", "testeira-display-chao-24-ganchos-duplaface-3195x150-10mm-1627412374.png", "wickbold-1675877305.png"];
+const metade=Math.ceil(clientes.length/2),logo=c=>`<div class="cli"><img src="img/clientes/${c}" alt="Cliente Kazulo"></div>`;
+[['cli1',clientes.slice(0,metade)],['cli2',clientes.slice(metade)]].forEach(([id,l])=>document.getElementById(id).innerHTML=(l.map(logo).join('')).repeat(2));
+
+/* Formulário */
+document.getElementById('form').addEventListener('submit',e=>{
+ e.preventDefault();const f=new FormData(e.target);
+ const c=ui('campos');
+ const txt=`${ui('wppSite')}\n\n${c[0]}: ${f.get('nome')}\n${c[1]}: ${f.get('empresa')}\n${c[2]}: ${f.get('email')||'-'}\n${c[3]}: ${f.get('tel')}\n${c[4]}: ${f.get('tipo')}\n${c[5]}: ${f.get('msg')||'-'}\n${c[6]}: ${NOMES_IDIOMA[LANG]}`;
+ const ass=document.getElementById('f-assunto'),seg=document.getElementById('f-seg');
+ const org=document.getElementById('f-origem');
+ const txt2=txt+`\n${ui('campos2')[0]}: ${ass.options[ass.selectedIndex].text}\n${ui('campos2')[1]}: ${seg.options[seg.selectedIndex].text}\n${ui('campos2')[2]}: ${org.options[org.selectedIndex].text}`;
+ const fone=ass.value==='forn'?'5519993810291':'5519993251683';
+ window.open('https://api.whatsapp.com/send?phone='+fone+'&text='+encodeURIComponent(txt2),'_blank');
+});
+
+/* Menu ativo e fechar no celular */
+const links=[...document.querySelectorAll('nav a')];
+links.forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('aberto')));
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let at=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<140)at=i});links.forEach((a,i)=>a.classList.toggle('ativo',i===at))});
+document.getElementById('ano').textContent=new Date().getFullYear();
+
+/* Política e Trabalhe conosco */
+const pol=document.getElementById('politica');
+document.querySelectorAll('.link-pol').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();pol.classList.add('aberto')}));
+pol.querySelector('.fechar-m').onclick=()=>pol.classList.remove('aberto');
+pol.onclick=e=>{if(e.target===pol)pol.classList.remove('aberto')};
+document.getElementById('lnkRH').addEventListener('click',()=>{document.getElementById('f-assunto').value='rh'});
+
+/* Aviso de cookies */
+(()=>{const c=document.getElementById('cookies');let ok=false;try{ok=localStorage.getItem('kazulo-cookies')==='ok'}catch(e){}
+ if(!ok)c.classList.add('ver');
+ document.getElementById('okCookies').onclick=()=>{c.classList.remove('ver');try{localStorage.setItem('kazulo-cookies','ok')}catch(e){}};})();
+
+/* ===== Movimento ===== */
+document.getElementById('fabVideo').src=document.querySelector('.slide-fab video').src;
+const reduzir=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// cabeçalho compacto, barra de progresso, botão subir
+const hdr=document.querySelector('header'),prog=document.getElementById('progresso'),subir=document.getElementById('subir');
+const aoRolar=()=>{const y=scrollY,t=document.documentElement.scrollHeight-innerHeight;hdr.classList.toggle('compacto',y>80);prog.style.width=(t>0?y/t*100:0)+'%';subir.classList.toggle('ver',y>700)};
+addEventListener('scroll',aoRolar,{passive:true});aoRolar();
+subir.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+// marcar elementos para revelar
+const marcar=(sel,tipo,passo=90)=>document.querySelectorAll(sel).forEach(el=>{el.classList.add('rv');if(tipo)el.classList.add(tipo);const irmaos=[...el.parentElement.children].filter(x=>x.matches(sel));el.style.transitionDelay=(irmaos.indexOf(el)%6)*passo+'ms'});
+marcar('.titulo');marcar('.empresa .wrap>img','esq');marcar('.empresa .wrap>div','dir');
+marcar('.serv');marcar('.fab-video','esq');
+marcar('.sustent .fotos-s','esq');marcar('.sustent .wrap>div:last-child','dir');marcar('.faq details',null,70);
+marcar('.contato .wrap>div','esq');marcar('.contato form','dir');marcar('.chamada .wrap>*');marcar('footer .cols>div',null,80);
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv,.capac,.linha-proc,.titulo').forEach(el=>obs.observe(el));
+// contadores
+const LOCAL={pt:'pt-BR',es:'es-ES',en:'en-US',de:'de-DE'};
+const fmt=(el,v)=>el.textContent=el.dataset.ano?String(Math.round(v)):Math.round(v).toLocaleString(LOCAL[LANG]);
+function contar(el){const fim=+el.dataset.n,ini=el.dataset.ano?1950:0,t0=performance.now(),d=1600;
+ if(reduzir){fmt(el,fim);return}
+ const passo=t=>{const p=Math.min((t-t0)/d,1);fmt(el,ini+(fim-ini)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(passo)};requestAnimationFrame(passo)}
+const obsN=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){contar(e.target);obsN.unobserve(e.target)}}),{threshold:.6});
+document.querySelectorAll('.cnt').forEach(el=>obsN.observe(el));
+function marcarDinamicos(){marcar('.card');marcar('.fab-grade figure','zoom',70);document.querySelectorAll('.card,.fab-grade figure').forEach(el=>obs.observe(el))}
+const reformatar=()=>document.querySelectorAll('.cnt').forEach(el=>fmt(el,+el.dataset.n));
+// vídeos: só tocam quando visíveis
+const obsV=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.2});
+document.querySelectorAll('video').forEach(v=>obsV.observe(v));
+// galeria: reanimar ao filtrar
+const _aplicar=aplicar;aplicar=function(){_aplicar();gal.querySelectorAll('figure:not(.oculta)').forEach((f,i)=>{f.style.animation='none';f.offsetWidth;f.style.animation='';f.style.animationDelay=Math.min(i,20)*30+'ms'})};
+
+/* Seletor de idioma */
+function renderTudo(){renderProdutos();renderFiltros();renderFabrica();if(typeof reformatar==='function'){reformatar();marcarDinamicos()}}
+document.getElementById('idiomas').innerHTML=Object.entries(IDIOMAS).map(([l,s])=>`<button data-l="${l}" title="${NOMES_IDIOMA[l]}" aria-label="${NOMES_IDIOMA[l]}">${BANDEIRAS[l]}<span>${s}</span></button>`).join('');
+document.getElementById('idiomas').onclick=e=>{const b=e.target.closest('button');if(b)mudarIdioma(b.dataset.l)};
+mudarIdioma(idiomaInicial());
+</script>
+</body>
+</html>
