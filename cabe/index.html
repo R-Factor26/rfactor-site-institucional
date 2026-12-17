@@ -194,6 +194,10 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-a]')
 document.addEventListener('input',e=>{const t=e.target;if(t.id==='busca'){S.busca=t.value;const l=$('lista');l.innerHTML=listaCli(l.dataset.l);return}const k=t.dataset.f;if(!k)return;if(k==='fone'&&t.selectionStart===t.value.length)t.value=fone(t.value);S.d[k]=t.value;if(S.v==='fcliente')dup();guarda()});
 document.addEventListener('change',e=>{if(e.target.dataset.f==='data')draw()});
 document.addEventListener('input',async e=>{if(e.target.dataset.f!=='cep')return;const d=S.d,n=dig(e.target.value);$('cepm').textContent='';if(n.length!==8)return;$('cepm').textContent='Procurando o endereço…';try{const j=await(await fetch('https://viacep.com.br/ws/'+n+'/json/')).json();if(S.d!==d||dig(d.cep)!==n)return;if(j.erro){$('cepm').textContent='Não achei esse CEP. Preencha a rua abaixo.';return}if(j.logradouro)d.rua=j.logradouro;if(j.bairro)d.bairro=j.bairro;if(j.localidade)d.cidade=j.localidade;draw();$(j.logradouro?'f-numero':'f-rua').focus()}catch{if($('cepm'))$('cepm').textContent='Não consegui procurar o CEP. Preencha a rua abaixo.'}});
+const VER='3aa4716b';let olhando=false;
+const atualiza=async()=>{if(olhando||document.hidden)return;olhando=true;try{const q=await fetch('versao.txt?t='+Date.now(),{cache:'no-store'});if(!q.ok)return;const v=(await q.text()).trim();if(!v||v===VER||g>=0||document.querySelector('dialog[open]')||['fcliente','fproduto','pedido'].includes(S.v))return;
+if(sessionStorage.getItem('cabe-ver')===v)return;sessionStorage.setItem('cabe-ver',v);await fetch(location.pathname,{cache:'reload'});location.replace(location.pathname+'?v='+v)}catch{}finally{olhando=false}};
+setTimeout(atualiza,1500);addEventListener('pageshow',atualiza);document.addEventListener('visibilitychange',atualiza);setInterval(atualiza,300000);
 const start=s=>{if(s?.v)Object.assign(S,s);if(S.demo)D=lido()||exemplo();draw()};
 const semBanco=()=>{if(S.demo)return;D=lido()||exemplo();S.demo=S.pronto=true;draw();capa()};
 const liga=async()=>{db=await(window.claude?.use?.('db')??null);if(!db){S.pronto=true;return semBanco()}
