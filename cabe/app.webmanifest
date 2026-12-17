@@ -1,0 +1,30 @@
+{
+ "id": "/cabe/",
+ "name": "CABE Descartáveis e Limpeza",
+ "short_name": "CABE",
+ "lang": "pt-BR",
+ "start_url": "/cabe/",
+ "scope": "/cabe/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0abab5",
+ "theme_color": "#0abab5",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icone-512m.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
